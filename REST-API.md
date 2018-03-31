@@ -1,38 +1,3 @@
-## GET /employee/all/brief
-**Request:**
-
-empty
-
-**Response:**
-```json
-[
-    {
-        "id":1,
-        "firstName":"Иван",
-        "lastName":"Иванов",
-        "middleName":"Иванович",
-        "hrName":"Бежецкова Е.",
-        "employmentTimestamp":"2017-07-10 16:30:00",
-        "workflow":[
-            {
-                "step":1,
-                "name":"Сотрудник добавлен в систему",
-                "status":"COMPLETE"
-            },
-            {
-                "step":3,
-                "name":"Ставятся задачи на испытательный срок",
-                "status":"IN_PROCESS"
-            },
-            {
-                "step":10,
-                "name":"Успешное прохождение испытательного срока",
-                "status":"INCOMPLETE"
-            }
-        ]
-    }
-]
-```
 ## GET /employee/all
 **Request:**
 
@@ -41,44 +6,56 @@ empty
 **Response:**
 ```json
 [
-    {
-        "id":1,
-        "fullName":"Иванов Иван Иванович",
-        "email":"ivanov@hh.ru",
-        "insideLink":"inside.hh.ru/ivanov",
-        "position":"Разработчик",
-        "chiefName":"Крылов Виталий Анатольевич",
-        "chiefEmail":"v.krylov@hh.ru",
-        "chiefInsideLink":"inside.hh.ru/krylov",
-        "mentorName":"Гусев Виктор Петрович",
-        "mentorEmail":"v.gusev@hh.ru",
-        "mentorInsideLink":"inside.hh.ru/gusev",
-        "hrName":"Бежецкова Екатерина",
-        "hrEmail":"e.bezetskova@hh.ru",
-        "hrInsideLink":"inside.hh.ru/bezetskova",
-        "employmentTimestamp":"2017-07-10 00:00:00",
-        "probationEndTimestamp":"2017-10-10 00:00:00",
-        "workflow":[
-            {
-                "step":1,
-                "name":"Сотрудник добавлен в систему",
-                "status":"COMPLETE",
-                "deadlineTimestamp":"2017-07-10 17:00:00"
-            },
-            {
-                "step":3,
-                "name":"Ставятся задачи на испытательный срок",
-                "status":"IN_PROCESS",
-                "deadlineTimestamp":"2017-07-16 15:00:00"
-            },
-            {
-                "step":10,
-                "name":"Успешное прохождение испытательного срока",
-                "status":"INCOMPLETE",
-                "deadlineTimestamp":"2017-10-10 00:00:00"
-            }
-        ]
-    }
+  {
+    "id": 1,
+    "firstName": "Джон",
+    "lastName": "МакКлейн",
+    "middleName": "МакКлейн",
+    "hrName": "Гейтс Билл",
+    "employmentTimestamp": "2018-03-31 08:53:46",
+    "workflow": [
+      {
+        "id": 8,
+        "type": "ADD",
+        "status": "CURRENT"
+      },
+      {
+        "id": 7,
+        "type": "TASK_LIST",
+        "status": "NOT_DONE"
+      },
+      {
+        "id": 6,
+        "type": "WELCOME_MEETING",
+        "status": "NOT_DONE"
+      },
+      {
+        "id": 5,
+        "type": "INTERIM_MEETING",
+        "status": "NOT_DONE"
+      },
+      {
+        "id": 4,
+        "type": "INTERIM_MEETING_RESULT",
+        "status": "NOT_DONE"
+      },
+      {
+        "id": 3,
+        "type": "FINAL_MEETING",
+        "status": "NOT_DONE"
+      },
+      {
+        "id": 2,
+        "type": "FINAL_MEETING_RESULT",
+        "status": "NOT_DONE"
+      },
+      {
+        "id": 1,
+        "type": "QUESTIONNAIRE",
+        "status": "NOT_DONE"
+      }
+    ]
+  }
 ]
 ```
 
@@ -90,48 +67,97 @@ empty
 **Response:**
 ```json
 {
-    "id":1,
-    "fullName":"Иванов Иван Иванович",
-    "email":"ivanov@hh.ru",
-    "insideLink":"inside.hh.ru/ivanov",
-    "position":"Разработчик",
-    "chiefName":"Крылов Виталий Анатольевич",
-    "chiefEmail":"v.krylov@hh.ru",
-    "chiefInsideLink":"inside.hh.ru/krylov",
-    "mentorName":"Гусев Виктор Петрович",
-    "mentorEmail":"v.gusev@hh.ru",
-    "mentorInsideLink":"inside.hh.ru/gusev",
-    "hrName":"Бежецкова Екатерина",
-    "hrEmail":"e.bezetskova@hh.ru",
-    "hrInsideLink":"inside.hh.ru/bezetskova",
-    "employmentTimestamp":"2017-07-10 00:00:00",
-    "probationEndTimestamp":"2017-10-10 00:00:00",
-    "workflow":[
-        {
-            "step":1,
-            "name":"Сотрудник добавлен в систему",
-            "status":"COMPLETE",
-            "deadlineTimestamp":"2017-07-10 17:00:00"
-        },
-        {
-            "step":3,
-            "name":"Ставятся задачи на испытательный срок",
-            "status":"IN_PROCESS",
-            "deadlineTimestamp":"2017-07-16 15:00:00"
-        },
-        {
-            "step":10,
-            "name":"Успешное прохождение испытательного срока",
-            "status":"INCOMPLETE",
-            "deadlineTimestamp":"2017-10-10 00:00:00"
-        }
-    ],
-    "comments":[
-        {
-            "postTimestamp":"2017-07-11 16:54:42",
-            "text":"Попинать начальника чтобы не забыл поставить задачи",
-            "step":3
-        }
-    ]
+  "id": 1,
+  "self": {
+    "id": 3,
+    "firstName": "Джон",
+    "lastName": "МакКлейн",
+    "middleName": "МакКлейн",
+    "email": "die@hard.com",
+    "inside": "john"
+  },
+  "chief": {
+    "id": 1,
+    "firstName": "Гусев",
+    "lastName": "Леонид",
+    "middleName": "Викторович",
+    "email": "l.gusev@hh.ru",
+    "inside": "gusev"
+  },
+  "mentor": {
+    "id": 1,
+    "firstName": "Гусев",
+    "lastName": "Леонид",
+    "middleName": "Викторович",
+    "email": "l.gusev@hh.ru",
+    "inside": "gusev"
+  },
+  "hr": {
+    "id": 1,
+    "firstName": "Билл",
+    "lastName": "Гейтс",
+    "middleName": null,
+    "email": "gates@microsoft.com",
+    "inside": "gates"
+  },
+  "employmentTimestamp": "2018-03-31 08:53:46",
+  "workflow": [
+    {
+      "id": 8,
+      "type": "ADD",
+      "status": "CURRENT",
+      "deadlineTimestamp": null,
+      "comment": null
+    },
+    {
+      "id": 7,
+      "type": "TASK_LIST",
+      "status": "NOT_DONE",
+      "deadlineTimestamp": null,
+      "comment": null
+    },
+    {
+      "id": 6,
+      "type": "WELCOME_MEETING",
+      "status": "NOT_DONE",
+      "deadlineTimestamp": null,
+      "comment": null
+    },
+    {
+      "id": 5,
+      "type": "INTERIM_MEETING",
+      "status": "NOT_DONE",
+      "deadlineTimestamp": null,
+      "comment": null
+    },
+    {
+      "id": 4,
+      "type": "INTERIM_MEETING_RESULT",
+      "status": "NOT_DONE",
+      "deadlineTimestamp": null,
+      "comment": null
+    },
+    {
+      "id": 3,
+      "type": "FINAL_MEETING",
+      "status": "NOT_DONE",
+      "deadlineTimestamp": null,
+      "comment": null
+    },
+    {
+      "id": 2,
+      "type": "FINAL_MEETING_RESULT",
+      "status": "NOT_DONE",
+      "deadlineTimestamp": null,
+      "comment": null
+    },
+    {
+      "id": 1,
+      "type": "QUESTIONNAIRE",
+      "status": "NOT_DONE",
+      "deadlineTimestamp": null,
+      "comment": null
+    }
+  ]
 }
 ```
