@@ -12,7 +12,7 @@ empty
     "lastName": "МакКлейн",
     "middleName": "МакКлейн",
     "hrName": "Гейтс Билл",
-    "employmentTimestamp": "2018-03-31 08:53:46",
+    "employmentDate": "2018-03-31",
     "workflow": [
       {
         "id": 8,
@@ -68,7 +68,7 @@ empty
 ```json
 {
   "id": 1,
-  "self": {
+  "employee": {
     "id": 3,
     "firstName": "Джон",
     "lastName": "МакКлейн",
@@ -100,62 +100,62 @@ empty
     "email": "gates@microsoft.com",
     "inside": "gates"
   },
-  "employmentTimestamp": "2018-03-31 08:53:46",
+  "employmentDate": "2018-03-31",
   "workflow": [
     {
       "id": 8,
       "type": "ADD",
       "status": "CURRENT",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     },
     {
       "id": 7,
       "type": "TASK_LIST",
       "status": "NOT_DONE",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     },
     {
       "id": 6,
       "type": "WELCOME_MEETING",
       "status": "NOT_DONE",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     },
     {
       "id": 5,
       "type": "INTERIM_MEETING",
       "status": "NOT_DONE",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     },
     {
       "id": 4,
       "type": "INTERIM_MEETING_RESULT",
       "status": "NOT_DONE",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     },
     {
       "id": 3,
       "type": "FINAL_MEETING",
       "status": "NOT_DONE",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     },
     {
       "id": 2,
       "type": "FINAL_MEETING_RESULT",
       "status": "NOT_DONE",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     },
     {
       "id": 1,
       "type": "QUESTIONNAIRE",
       "status": "NOT_DONE",
-      "deadlineTimestamp": null,
+      "deadlineDate": null,
       "comment": null
     }
   ]
