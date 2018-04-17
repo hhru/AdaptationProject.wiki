@@ -101,11 +101,15 @@
     ```sh
     $ sudo nano /etc/environment
     ```
-    Then append
+    then append
     ```
     JDBC_USER=postgres
     JDBC_PASSWORD=123
     JDBC_URL=jdbc:postgresql://localhost:5432/postgres
+
+    oauth.redirect-uri=<SLACK>
+    oauth.client.id=<SLACK>
+    oauth.client.secret=<SLACK>
     ```
 
 20. Install adaptation
