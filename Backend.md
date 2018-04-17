@@ -95,6 +95,7 @@
 18. Clone Adaptation
     ```sh
     $ git clone https://github.com/hhru/AdaptationProject adaptation
+    $ cd adaptation/backend
     ```
 
 19. Install adaptation
