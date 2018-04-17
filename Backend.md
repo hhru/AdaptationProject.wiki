@@ -97,13 +97,23 @@
     $ git clone https://github.com/hhru/AdaptationProject adaptation
     $ cd adaptation/backend
     ```
+19. Configure environment
+    ```sh
+    $ sudo nano /etc/environment
+    ```
+    Then append
+    ```
+    JDBC_USER=postgres
+    JDBC_PASSWORD=123
+    JDBC_URL=jdbc:postgresql://localhost:5432/postgres
+    ```
 
-19. Install adaptation
+20. Install adaptation
     ```sh
     $ mvn clean install
     ```
 
-20. Make DB
+21. Make DB
     ```
     $ mvn flyway:migrate
     ```
