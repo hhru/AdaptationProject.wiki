@@ -107,9 +107,9 @@
     JDBC_PASSWORD=123
     JDBC_URL=jdbc:postgresql://localhost:5432/postgres
 
-    oauth.redirect-uri=<SLACK>
-    oauth.client.id=<SLACK>
-    oauth.client.secret=<SLACK>
+    OAUTH_URL=<SLACK>
+    OAUTH_CLIENT_ID=<SLACK>
+    OAUTH_CLIENT_SECRET=<SLACK>
     ```
 
 20. Install adaptation
