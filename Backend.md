@@ -105,7 +105,7 @@
     ```
     JDBC_USER=postgres
     JDBC_PASSWORD=123
-    JDBC_URL=jdbc:postgresql://localhost:5432/postgres
+    JDBC_URL=jdbc:postgresql://localhost:5432/postgres?stringtype=unspecified
 
     OAUTH_URL=<SLACK>
     OAUTH_CLIENT_ID=<SLACK>
